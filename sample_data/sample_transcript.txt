@@ -1,0 +1,1 @@
+John will prepare the project report by Friday. Priya will review the report next Monday. The team decided to use PostgreSQL for the database. The deployment date has not yet been finalized.

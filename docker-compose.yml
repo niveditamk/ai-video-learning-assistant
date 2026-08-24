@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  meeting-summarizer:
+    build: .
+    container_name: meeting-summarizer-app
+    ports:
+      - "8501:8501"
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - OPENAI_MODEL=gpt-4o-mini
+      - WHISPER_MODEL=whisper-1
+      - DB_NAME=meeting_summarizer.db
+    volumes:
+      - ./data:/app/data
+      - ./meeting_summarizer.db:/app/meeting_summarizer.db
+    restart: unless-stopped
